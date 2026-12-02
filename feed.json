@@ -11,6 +11,21 @@
     },
     "items": [
         {
+            "id": "https://www.altstaedter-grundschule.de/adventssingen-2/",
+            "url": "https://www.altstaedter-grundschule.de/adventssingen-2/",
+            "title": "Adventssingen",
+            "summary": "In diesem Jahr treffen wir uns jeden Dienstag zum Adventssingen in der Aula. Die ersten und zweiten Klassen sagen ihr Gedicht \"Der Bratapfel\" auf und die 3. und vierten Klassen präsentieren \"Weihnachten\" von Joseph von Eichendorff. Gemeinsam singen wir \"In der Weihnachtsbäckerei\", \"dicke rote Kerzen\",&hellip;",
+            "content_html": "<p>In diesem Jahr treffen wir uns jeden Dienstag zum Adventssingen in der Aula. Die ersten und zweiten Klassen sagen ihr Gedicht \"Der Bratapfel\" auf und die 3. und vierten Klassen präsentieren \"Weihnachten\" von Joseph von Eichendorff. Gemeinsam singen wir \"In der Weihnachtsbäckerei\", \"dicke rote Kerzen\", \"\"Rudolf, das kleine Rentier\", \"Jingle Bells\", \"Schneeflöckchen, Weißröckchen\" und einen Kanon üben wir noch ein. Es ist eine schöne Zeit, gemeinsam zu singen.</p>\n<div class=\"gallery-wrapper\"><div class=\"gallery\" data-is-empty=\"false\" data-translation=\"Add images\" data-columns=\"2\">\n<figure class=\"gallery__item\"><a href=\"https://www.altstaedter-grundschule.de/media/posts/193/gallery/Adventssingen_2.jpg\" data-size=\"1600x1200\"><img loading=\"lazy\" src=\"https://www.altstaedter-grundschule.de/media/posts/193/gallery/Adventssingen_2-thumbnail.jpg\" alt=\"\" width=\"720\" height=\"540\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.altstaedter-grundschule.de/media/posts/193/gallery/Adventssingen_3.jpg\" data-size=\"1600x1180\"><img loading=\"lazy\" src=\"https://www.altstaedter-grundschule.de/media/posts/193/gallery/Adventssingen_3-thumbnail.jpg\" alt=\"\" width=\"720\" height=\"531\"></a></figure>\n</div></div>",
+            "image": "https://www.altstaedter-grundschule.de/media/posts/193/Adventssingen_1.jpg",
+            "author": {
+                "name": "Rita Lemper"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-02T19:14:36+01:00",
+            "date_modified": "2026-12-02T19:14:36+01:00"
+        },
+        {
             "id": "https://www.altstaedter-grundschule.de/ein-werbeplakat-aus-der-klasse-3a/",
             "url": "https://www.altstaedter-grundschule.de/ein-werbeplakat-aus-der-klasse-3a/",
             "title": "Ein Werbeplakat aus der Klasse 3a",
@@ -144,21 +159,6 @@
             ],
             "date_published": "2026-06-28T19:00:47+02:00",
             "date_modified": "2026-06-29T18:30:36+02:00"
-        },
-        {
-            "id": "https://www.altstaedter-grundschule.de/t-shirts-aus-der-kunst-ag/",
-            "url": "https://www.altstaedter-grundschule.de/t-shirts-aus-der-kunst-ag/",
-            "title": "T-Shirts aus der Kunst-AG",
-            "summary": "Ein T-Shirt mit ganz persönlichem Aufdruck! Die einzelnen Schritte dahin vom ersten Entwurf bis zum fertig bedrucktem Shirt könnt ihr in der neuen Vitrinen-Ausstellung der AG Textile Kunst entdecken.Ein T-Shirt mit ganz persönlichem Aufdruck! Die einzelnen Schritte dahin vom ersten Entwurf bis zum fertig bedrucktem&hellip;",
-            "content_html": "<p class=\"align-center\"><strong>Ein T-Shirt mit ganz persönlichem Aufdruck!</strong> <br>Die einzelnen Schritte dahin vom ersten Entwurf bis zum fertig bedrucktem Shirt könnt ihr in der neuen Vitrinen-Ausstellung der AG Textile Kunst entdecken.Ein T-Shirt mit ganz persönlichem Aufdruck! <br>Die einzelnen Schritte dahin vom ersten Entwurf bis zum fertig bedrucktem Shirt könnt ihr in der neuen Vitrinen-Ausstellung der AG Textile Kunst entdecken.</p>\n<figure class=\"post__image\"><img loading=\"lazy\"  src=\"https://www.altstaedter-grundschule.de/media/posts/182/Kunst_1.jpg\" alt=\"\" width=\"1600\" height=\"1200\" sizes=\"(max-width: 48em) 100vw, 768px\" srcset=\"https://www.altstaedter-grundschule.de/media/posts/182/responsive/Kunst_1-xs.jpg 300w ,https://www.altstaedter-grundschule.de/media/posts/182/responsive/Kunst_1-sm.jpg 480w ,https://www.altstaedter-grundschule.de/media/posts/182/responsive/Kunst_1-md.jpg 768w ,https://www.altstaedter-grundschule.de/media/posts/182/responsive/Kunst_1-lg.jpg 1024w ,https://www.altstaedter-grundschule.de/media/posts/182/responsive/Kunst_1-xl.jpg 1360w ,https://www.altstaedter-grundschule.de/media/posts/182/responsive/Kunst_1-2xl.jpg 1600w\"></figure>",
-            "image": "https://www.altstaedter-grundschule.de/media/posts/182/Kunst_2.jpg",
-            "author": {
-                "name": "Rita Lemper"
-            },
-            "tags": [
-            ],
-            "date_published": "2026-06-14T22:07:31+02:00",
-            "date_modified": "2026-06-14T22:07:31+02:00"
         }
     ]
 }
